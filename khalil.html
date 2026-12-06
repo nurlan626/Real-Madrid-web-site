@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Madrid - My Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f2f5;
+            color: #222;
+        }
+
+        header {
+            background: #142b55;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            background: #d4af37;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #142b55;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        h2 {
+            color: #142b55;
+            margin-bottom: 15px;
+        }
+
+        p {
+            line-height: 1.7;
+        }
+
+        button {
+            background: #142b55;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background: #d4af37;
+            color: #142b55;
+        }
+
+        footer {
+            background: #142b55;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Real Madrid CF</h1>
+        <p>One Club. One History. One Dream.</p>
+    </header>
+
+    <nav>
+        <a href="#history">History</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#players">Players</a>
+    </nav>
+
+    <div class="container">
+
+        <section class="card" id="history">
+            <h2>History of Real Madrid</h2>
+            <p>
+                Real Madrid is one of the most famous football
+                clubs in the world. The club was founded in 1902
+                in Madrid, Spain. It has millions of fans around
+                the world and a very long history.
+            </p>
+        </section>
+
+        <section class="card" id="achievements">
+            <h2>Achievements</h2>
+            <p>
+                Real Madrid has won many important trophies.
+                The club is especially famous for its success
+                in the UEFA Champions League and La Liga.
+            </p>
+        </section>
+
+        <section class="card" id="players">
+            <h2>Famous Players</h2>
+            <p>
+                Many legendary football players have played
+                for Real Madrid, including Cristiano Ronaldo,
+                Zinedine Zidane, and Sergio Ramos.
+            </p>
+
+            <button onclick="showMessage()">
+                Click Me
+            </button>
+
+            <p id="message"></p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Created by Xalil | Real Madrid Fan Page</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").innerText =
+                "Hala Madrid! Best club in the world!";
+        }
+    </script>
+
+</body>
+</html>
